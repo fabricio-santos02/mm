@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Redações</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            
+            </ul>
+            <ul class="nav-links">
+    <li><a href="#home">Início</a></li>
+    <li><a href="#redacoes">Redações</a></li>
+    <li><a href="https://www.instagram.com/eo___souzaa/" target="_blank">Contato</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="home">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Portfólio de Redações</h1>
+            <p>Uma coleção cuidadosamente selecionada de redações que exploram diversos temas e perspectivas.</p>
+        </section>
+
+        <!-- Filtros -->
+        <div class="filters">
+            <button class="filter-btn" data-filter="argumentativa">Redações</button>
+        </div>
+
+        <!-- Grid de Redações -->
+        <section id="redacoes" class="redacoes-grid"></section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="redacaoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h2 id="modalTitle"></h2>
+                    <div class="modal-meta">
+                        <span id="modalCategory"></span>
+                        <span id="modalDate"></span>
+                        <span id="modalWords"></span>
+                    </div>
+                </div>
+                <button class="close-btn" onclick="fecharModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contato">
+        <p>&copy; Fabricio. 3E</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
